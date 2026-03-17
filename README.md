@@ -1,45 +1,43 @@
-# 👋 Hey, I'm Hema Pandey! (she/her)
+👋 Hey, I'm Hema Pandey! (she/her)
+I'm a SOC Analyst aspirant with a builder’s mindset and a disciplined learning journey.
+I believe in showing the process + proof — my GitHub reflects daily logs, labs, and hands‑on projects in cybersecurity.
 
-I'm a full-stack MERN developer with a creative spark and a builder’s mindset.    
-I believe in showing the process, not just the polished result. My work-in-progress reflects **consistency, originality, and ownership**.
+🔐 Current Cybersecurity Journey
+90‑Day SOC Analyst Roadmap → Daily GitHub logs + Weekly LinkedIn posts
 
----
+Hands‑on labs in Wireshark, Splunk, ELK, Autopsy, Volatility
 
-## 🍜 Beyond Code
+Building Python automation scripts for log parsing & threat detection
 
-- Founder of **Pandeyji  MOMO** – a street food venture blending customer joy with branding flair.
-- Traditional **Madhubani artist** – one of my works lives in my teacher’s home.
-- Tech, business, and art have taught me to think holistically—balancing logic, empathy, and design.
+Documenting Incident Response playbooks and case studies
 
----
+Exploring Cloud Security (AWS/Azure) and Threat Hunting
 
-## 🎓 Education
+🛡️ Projects & Labs
+Wireshark Traffic Analysis → DNS/HTTP/HTTPS capture & anomaly detection
 
-**Bachelor of Computer Applications**   
-Indira Gandhi National Open University (IGNOU)  (2022-2025)
-Self-taught, self-paced, and project-oriented—balancing real-world application with academic grounding.
+Linux Log Monitoring → Automated failed login alerts with Bash
 
----
+Windows Event Analysis → Suspicious activity tracking via Event Viewer
 
-## 💻 Current Project Journey
+Splunk SIEM Dashboards → Correlation rules for brute force & phishing
 
-🛠 Building frontend, backend, and full-stack apps  
-🧩 Creating mini-tools, productivity builds, and UI showcases  
+Incident Response Report → Phishing case study with containment steps
 
----
+Threat Hunting Queries → Splunk searches for lateral movement & insider threats
 
-## 🔧 Technical Skills
+Python Log Parser → Automated detection of repeated failed logins
 
-**Languages & Frontend**: HTML5, CSS3, JavaScript, React.js  
-**Backend**: Node.js, Express.js  
-**Database**: MongoDB  
-**Tools**: Git, GitHub, VS Code  
-**Deployment**: Vercel, Netlify
+Cloud Security Logs → AWS CloudTrail analysis for unauthorized access
 
----
+Digital Forensics Basics → Disk/memory analysis using Autopsy & Volatility
 
+🎓 Education
+Bachelor of Computer Applications (BCA) – IGNOU (2022–2025)
+Master of Computer Applications (MCA) – Admission Planned (2026–2028)
 
-## 📫 Let's Connect
+📫 Let's Connect
+💼 LinkedIn: [https://www.linkedin.com/in/hema-dev/]
 
-- 💼 LinkedIn: [https://www.linkedin.com/in/hema-dev/]
+💻 GitHub: [https://github.com/hema-pandey]
 
