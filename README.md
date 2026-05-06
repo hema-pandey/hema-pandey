@@ -1,43 +1,27 @@
-👋 Hey, I'm Hema Pandey! (she/her)
-I'm a SOC Analyst aspirant with a builder’s mindset and a disciplined learning journey.
-I believe in showing the process + proof — my GitHub reflects daily logs, labs, and hands‑on projects in cybersecurity.
+# 👋 Hey, I'm Hema Pandey  
 
-🔐 Current Cybersecurity Journey
-90‑Day SOC Analyst Roadmap → Daily GitHub logs + Weekly LinkedIn posts
+🚀 AI/ML Engineer Aspirant | Python • SQL • Machine Learning • Deep Learning • GenAI  
 
-Hands‑on labs in Wireshark, Splunk, ELK, Autopsy, Volatility
+I’m building my journey in AI/ML with a focus on **end‑to‑end ML pipelines, GenAI projects, and practical deployment**.  
+My GitHub reflects **daily learning logs, hands‑on projects, and proof of work**.  
 
-Building Python automation scripts for log parsing & threat detection
+### 🔑 Current Focus
+- Python, SQL, Data Analysis & Visualization  
+- Machine Learning (Regression, Classification, Clustering, Recommendation Systems)  
+- Deep Learning basics with PyTorch & TensorFlow  
+- GenAI (RAG, Embeddings, NLP, Chatbots)  
+- Deployment with Streamlit, Flask & Cloud  
 
-Documenting Incident Response playbooks and case studies
+### 📂 Featured Projects
+- **Food Business AI Platform** – AI‑powered recommendation & analytics  
+- **Smart Resume Analyzer** – ML + NLP for resume scoring  
+- **GenAI Chatbot** – RAG + embeddings for intelligent Q&A  
 
-Exploring Cloud Security (AWS/Azure) and Threat Hunting
+### 🎓 Education
+- BCA – IGNOU (2022–2025)  
+- MCA – Planned (2026–2028)  
 
-🛡️ Projects & Labs
-Wireshark Traffic Analysis → DNS/HTTP/HTTPS capture & anomaly detection
-
-Linux Log Monitoring → Automated failed login alerts with Bash
-
-Windows Event Analysis → Suspicious activity tracking via Event Viewer
-
-Splunk SIEM Dashboards → Correlation rules for brute force & phishing
-
-Incident Response Report → Phishing case study with containment steps
-
-Threat Hunting Queries → Splunk searches for lateral movement & insider threats
-
-Python Log Parser → Automated detection of repeated failed logins
-
-Cloud Security Logs → AWS CloudTrail analysis for unauthorized access
-
-Digital Forensics Basics → Disk/memory analysis using Autopsy & Volatility
-
-🎓 Education
-Bachelor of Computer Applications (BCA) – IGNOU (2022–2025)
-Master of Computer Applications (MCA) – Admission Planned (2026–2028)
-
-📫 Let's Connect
-💼 LinkedIn: [https://www.linkedin.com/in/hema-dev/]
-
-💻 GitHub: [https://github.com/hema-pandey]
+📫 **Connect with me**  
+- LinkedIn: [linkedin.com/in/hema-dev](https://www.linkedin.com/in/hema-dev)  
+- GitHub: [github.com/hema-pandey](https://github.com/hema-pandey)  
 
